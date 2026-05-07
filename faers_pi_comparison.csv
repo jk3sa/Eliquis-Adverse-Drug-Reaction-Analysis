@@ -1,0 +1,9 @@
+adr_label,faers_term,pi_n,pi_total,pi_pct,frequency,faers_pct,difference
+Epistaxis,Epistaxis,77,2676,2.88,59,1.32,-1.56
+Contusion,Contusion,49,2676,1.83,52,1.16,-0.67
+Hematuria,Haematuria,46,2676,1.72,21,0.47,-1.25
+Menorrhagia,Menorrhagia,38,2676,1.42,0,0.0,-1.42
+Hematoma,Haematoma,35,2676,1.31,9,0.2,-1.11
+Hemoptysis,Haemoptysis,32,2676,1.2,18,0.4,-0.8
+Rectal haemorrhage,Rectal haemorrhage,26,2676,0.97,23,0.51,-0.46
+Gingival bleeding,Gingival bleeding,26,2676,0.97,9,0.2,-0.77

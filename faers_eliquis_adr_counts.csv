@@ -1,0 +1,996 @@
+reported_adverse_event,frequency,faers_pct
+Death,194,4.33
+Treatment noncompliance,106,2.36
+Off label use,103,2.3
+Fall,65,1.45
+Epistaxis,59,1.32
+Arthralgia,59,1.32
+Haemorrhage,53,1.18
+Contusion,52,1.16
+Inability to afford medication,45,1.0
+Fatigue,45,1.0
+Headache,44,0.98
+Cerebrovascular accident,44,0.98
+Gastrointestinal haemorrhage,42,0.94
+Hospitalisation,42,0.94
+Adverse event,41,0.91
+Dizziness,41,0.91
+Product use issue,40,0.89
+Atrial fibrillation,40,0.89
+Cerebral haemorrhage,39,0.87
+Pain in extremity,36,0.8
+Drug ineffective,35,0.78
+Pulmonary embolism,33,0.74
+Dyspnoea,32,0.71
+Pruritus,32,0.71
+Anaemia,31,0.69
+Subdural haematoma,30,0.67
+Thrombosis,28,0.62
+Drug interaction,27,0.6
+Product storage error,26,0.58
+Pain,26,0.58
+Cardiac disorder,26,0.58
+Condition aggravated,25,0.56
+Medication error,25,0.56
+Anxiety,24,0.54
+Therapy interrupted,24,0.54
+Malaise,23,0.51
+Rectal haemorrhage,23,0.51
+Wrong technique in product usage process,21,0.47
+Haematuria,21,0.47
+Product dose omission issue,20,0.45
+Back pain,20,0.45
+Weight decreased,20,0.45
+Melaena,19,0.42
+Rash,19,0.42
+Diarrhoea,18,0.4
+Renal impairment,18,0.4
+Adverse drug reaction,18,0.4
+Hypertension,18,0.4
+Haemoptysis,18,0.4
+Asthenia,17,0.38
+Hypotension,17,0.38
+Peripheral swelling,17,0.38
+Subarachnoid haemorrhage,16,0.36
+Haematochezia,15,0.33
+Interstitial lung disease,15,0.33
+Nausea,15,0.33
+Alopecia,15,0.33
+Myalgia,14,0.31
+Haemorrhagic stroke,14,0.31
+Duodenal ulcer,14,0.31
+Pericardial haemorrhage,13,0.29
+Insomnia,13,0.29
+Pulmonary alveolar haemorrhage,13,0.29
+Haemoglobin decreased,13,0.29
+Cutaneous vasculitis,13,0.29
+Tinnitus,12,0.27
+Sleep disorder,12,0.27
+Palpitations,12,0.27
+Deep vein thrombosis,12,0.27
+Haemorrhage intracranial,11,0.25
+Cough,11,0.25
+Blister,11,0.25
+Oesophagitis,11,0.25
+COVID-19,10,0.22
+Abdominal discomfort,10,0.22
+Depression,10,0.22
+Chest pain,9,0.2
+Haematemesis,9,0.2
+Gingival bleeding,9,0.2
+Groin pain,9,0.2
+Dementia,9,0.2
+Erythema,9,0.2
+Haematoma,9,0.2
+Suicidal ideation,9,0.2
+Pleural effusion,9,0.2
+Balance disorder,9,0.2
+Product dose omission in error,9,0.2
+Asthma,9,0.2
+Sudden death,9,0.2
+Upper gastrointestinal haemorrhage,9,0.2
+Head injury,9,0.2
+Hemiparesis,9,0.2
+Cataract,9,0.2
+Neuropathy peripheral,9,0.2
+Inappropriate schedule of product administration,9,0.2
+Ischaemic stroke,9,0.2
+Weight increased,8,0.18
+Feeling cold,8,0.18
+Gout,8,0.18
+Hypoaesthesia,8,0.18
+Nasopharyngitis,8,0.18
+Lung disorder,8,0.18
+Loss of personal independence in daily activities,8,0.18
+Cardiac ventricular thrombosis,8,0.18
+Skin lesion,8,0.18
+Arthropathy,8,0.18
+Urinary tract infection,8,0.18
+Treatment failure,8,0.18
+Abdominal pain upper,8,0.18
+Chronic obstructive pulmonary disease,8,0.18
+Feeling abnormal,8,0.18
+Cognitive disorder,8,0.18
+Incorrect dose administered,8,0.18
+Illness,8,0.18
+Oedema,8,0.18
+Gastrooesophageal reflux disease,7,0.16
+Genital herpes,7,0.16
+Frequent bowel movements,7,0.16
+Blood pressure decreased,7,0.16
+Memory impairment,7,0.16
+Craniocerebral injury,7,0.16
+Acute kidney injury,7,0.16
+Duodenitis,7,0.16
+Solar lentigo,7,0.16
+Atrial thrombosis,7,0.16
+Atrial flutter,7,0.16
+Product packaging quantity issue,7,0.16
+Ageusia,7,0.16
+Amnesia,7,0.16
+Transient ischaemic attack,7,0.16
+Thrombocytopenia,7,0.16
+Therapeutic product effect incomplete,7,0.16
+Post procedural haemorrhage,7,0.16
+Portal hypertensive gastropathy,7,0.16
+Product prescribing error,7,0.16
+Product dispensing error,7,0.16
+Neoplasm malignant,7,0.16
+Blood urine present,7,0.16
+Wheezing,7,0.16
+Hyperhidrosis,7,0.16
+Cerebral ischaemia,7,0.16
+Intentional product misuse,7,0.16
+Insurance issue,7,0.16
+Mobility decreased,7,0.16
+Muscle spasms,7,0.16
+Iron deficiency anaemia,7,0.16
+Internal haemorrhage,7,0.16
+Cardiac failure,7,0.16
+Sepsis,7,0.16
+Shock haemorrhagic,7,0.16
+Renal failure,7,0.16
+Product availability issue,6,0.13
+Prescription drug used without a prescription,6,0.13
+Arthritis,6,0.13
+Spontaneous splenic rupture,6,0.13
+Depressed mood,6,0.13
+Constipation,6,0.13
+Deafness,6,0.13
+Circumstance or information capable of leading to medication error,6,0.13
+Vomiting,6,0.13
+Coma scale abnormal,6,0.13
+Eczema,6,0.13
+Dry skin,6,0.13
+Bradycardia,6,0.13
+Lower gastrointestinal haemorrhage,6,0.13
+Blood loss anaemia,6,0.13
+Joint stiffness,6,0.13
+Intraventricular haemorrhage,6,0.13
+Cerebral haematoma,6,0.13
+Heart rate increased,6,0.13
+Cardiac failure congestive,6,0.13
+Skin exfoliation,6,0.13
+Raynaud's phenomenon,6,0.13
+Pneumonia,6,0.13
+Blood glucose increased,6,0.13
+Productive cough,6,0.13
+Ventricular tachycardia,5,0.11
+Agranulocytosis,5,0.11
+Visual impairment,5,0.11
+Vasculitis,5,0.11
+Sciatica,5,0.11
+Arrhythmia,5,0.11
+Skin laceration,5,0.11
+Seizure,5,0.11
+Therapy non-responder,5,0.11
+Angioedema,5,0.11
+Suicide attempt,5,0.11
+Osteomyelitis,5,0.11
+Poor quality product administered,5,0.11
+Pharyngeal swelling,5,0.11
+Pericardial effusion,5,0.11
+Product packaging issue,5,0.11
+Product physical issue,5,0.11
+Pyrexia,5,0.11
+Rash pruritic,5,0.11
+Staphylococcal infection,5,0.11
+Obstructive airways disorder,5,0.11
+Migraine,5,0.11
+Hypothyroidism,5,0.11
+Hypotonia,5,0.11
+Nodule,5,0.11
+Oedema peripheral,5,0.11
+Lung neoplasm malignant,5,0.11
+Hypersensitivity,5,0.11
+Hypoxia,5,0.11
+Increased tendency to bruise,5,0.11
+Exercise tolerance decreased,5,0.11
+Gait disturbance,5,0.11
+Full blood count abnormal,5,0.11
+Cerebral mass effect,5,0.11
+Gastric haemorrhage,5,0.11
+Chronic kidney disease,5,0.11
+Congenital musculoskeletal disorder,5,0.11
+Confusional state,5,0.11
+Eye swelling,5,0.11
+Drug hypersensitivity,5,0.11
+Dermatitis,5,0.11
+Dehydration,5,0.11
+Abdominal pain,5,0.11
+Urinary retention,4,0.09
+Urticaria,4,0.09
+Tumour haemorrhage,4,0.09
+Defaecation urgency,4,0.09
+Urinary incontinence,4,0.09
+Diabetes mellitus inadequate control,4,0.09
+Staphylococcal bacteraemia,4,0.09
+Swelling,4,0.09
+Tachycardia,4,0.09
+Transfusion,4,0.09
+Blood disorder,4,0.09
+Paraesthesia,4,0.09
+Burning sensation,4,0.09
+Infarction,4,0.09
+Cardiac arrest,4,0.09
+Diabetes mellitus,4,0.09
+Disease progression,4,0.09
+Diplopia,4,0.09
+Cyanosis,4,0.09
+Conjunctivitis allergic,4,0.09
+Arteriosclerosis coronary artery,4,0.09
+Sleep disorder due to a general medical condition,4,0.09
+Somnolence,4,0.09
+Spirometry abnormal,4,0.09
+Splenic rupture,4,0.09
+Spontaneous haematoma,4,0.09
+Renal disorder,4,0.09
+Pulmonary vasculitis,4,0.09
+Pulmonary thrombosis,4,0.09
+Pulmonary fibrosis,4,0.09
+Premature baby,4,0.09
+Product prescribing issue,4,0.09
+Dysphagia,4,0.09
+Dyspnoea exertional,4,0.09
+Respiratory symptom,4,0.09
+Dyspepsia,4,0.09
+Dust allergy,4,0.09
+Dry mouth,4,0.09
+Renal haemorrhage,4,0.09
+Drug intolerance,4,0.09
+Rib fracture,4,0.09
+Arteriosclerosis,4,0.09
+Mite allergy,4,0.09
+Loss of consciousness,4,0.09
+Limb discomfort,4,0.09
+Limb injury,4,0.09
+Conduction disorder,4,0.09
+Heavy menstrual bleeding,4,0.09
+Cardiac tamponade,4,0.09
+Hypoacusis,4,0.09
+Cerebral infarction,4,0.09
+Gastrointestinal disorder,4,0.09
+Haemoperitoneum,4,0.09
+Adrenal haemorrhage,4,0.09
+Abdominal wall haematoma,4,0.09
+Catheter site haemorrhage,4,0.09
+Foetal growth restriction,4,0.09
+Hypercoagulation,4,0.09
+Mycotic allergy,4,0.09
+Blood pressure increased,4,0.09
+Expired product administered,4,0.09
+Neonatal respiratory distress syndrome,4,0.09
+Myocardial infarction,4,0.09
+Joint swelling,4,0.09
+Eosinophilic granulomatosis with polyangiitis,4,0.09
+Blood pressure inadequately controlled,4,0.09
+Neurological symptom,4,0.09
+Neuritis,4,0.09
+Normochromic normocytic anaemia,4,0.09
+Type 2 diabetes mellitus,3,0.07
+Vision blurred,3,0.07
+Wound haemorrhage,3,0.07
+Underdose,3,0.07
+Abdominal pain lower,3,0.07
+Parietal lobe stroke,3,0.07
+Bleeding time prolonged,3,0.07
+Blindness transient,3,0.07
+Posture abnormal,3,0.07
+Rash maculo-papular,3,0.07
+Atrial tachycardia,3,0.07
+Respiratory failure,3,0.07
+Duodenal ulcer haemorrhage,3,0.07
+Rheumatoid arthritis,3,0.07
+Road traffic accident,3,0.07
+Anticoagulant-related nephropathy,3,0.07
+Antineutrophil cytoplasmic antibody positive,3,0.07
+Aphasia,3,0.07
+Aortic dissection,3,0.07
+Coronary artery disease,3,0.07
+Sinus disorder,3,0.07
+Device related thrombosis,3,0.07
+Stress,3,0.07
+Disease recurrence,3,0.07
+Total lung capacity abnormal,3,0.07
+Anosmia,3,0.07
+Therapy cessation,3,0.07
+Syncope,3,0.07
+Subdural haemorrhage,3,0.07
+Skin ulcer,3,0.07
+Spinal disorder,3,0.07
+Spinal stenosis,3,0.07
+Skin disorder,3,0.07
+Disturbance in attention,3,0.07
+Skin discolouration,3,0.07
+Multiple organ dysfunction syndrome,3,0.07
+Muscular weakness,3,0.07
+Large intestine polyp,3,0.07
+Colitis,3,0.07
+Lip swelling,3,0.07
+Extra dose administered,3,0.07
+Microcytic anaemia,3,0.07
+Metastases to liver,3,0.07
+Maternal exposure during pregnancy,3,0.07
+Malignant neoplasm progression,3,0.07
+Multiple drug therapy,3,0.07
+Mouth haemorrhage,3,0.07
+Nervousness,3,0.07
+Nephrolithiasis,3,0.07
+Nervous system disorder,3,0.07
+Blood pressure diastolic decreased,3,0.07
+Intra-abdominal haematoma,3,0.07
+Hypervolaemia,3,0.07
+Cellulitis,3,0.07
+Hallucination,3,0.07
+Heart rate decreased,3,0.07
+Hip fracture,3,0.07
+Intentional product use issue,3,0.07
+Haematoma muscle,3,0.07
+Haemorrhagic cholecystitis,3,0.07
+Haemorrhoidal haemorrhage,3,0.07
+Cholestasis,3,0.07
+General physical health deterioration,3,0.07
+Chills,3,0.07
+Gastric ulcer,3,0.07
+Fracture,3,0.07
+Gait inability,3,0.07
+Vertigo,3,0.07
+Acquired factor V deficiency,3,0.07
+Adrenal insufficiency,2,0.04
+Abdominal distension,2,0.04
+Agitation,2,0.04
+Alpha haemolytic streptococcal infection,2,0.04
+Venous thrombosis,2,0.04
+Acute respiratory failure,2,0.04
+Traumatic fracture,2,0.04
+Traumatic haematoma,2,0.04
+Chest discomfort,2,0.04
+Chondrodysplasia punctata,2,0.04
+Choroidal haemorrhage,2,0.04
+Chromaturia,2,0.04
+White blood cell count increased,2,0.04
+Wrong product administered,2,0.04
+Cystitis,2,0.04
+Throat irritation,2,0.04
+Thyroid haemorrhage,2,0.04
+Anal incontinence,2,0.04
+Angle closure glaucoma,2,0.04
+Animal attack,2,0.04
+Tension headache,2,0.04
+Stomatitis,2,0.04
+Glycosylated haemoglobin abnormal,2,0.04
+Haemarthrosis,2,0.04
+Forced expiratory volume decreased,2,0.04
+Full blood count decreased,2,0.04
+Taste disorder,2,0.04
+Depressive symptom,2,0.04
+Device related infection,2,0.04
+Diarrhoea haemorrhagic,2,0.04
+Discomfort,2,0.04
+Skin odour abnormal,2,0.04
+Sleep apnoea syndrome,2,0.04
+Sleep terror,2,0.04
+Splenic haemorrhage,2,0.04
+Splenic infarction,2,0.04
+Spontaneous haemorrhage,2,0.04
+Contraindicated product administered,2,0.04
+Coronary artery occlusion,2,0.04
+Haemothorax,2,0.04
+Cardiospasm,2,0.04
+Carotid arteriosclerosis,2,0.04
+Gastrointestinal angiodysplasia,2,0.04
+Diverticulum intestinal haemorrhagic,2,0.04
+Skin haemorrhage,2,0.04
+Aortic dilatation,2,0.04
+Arterial haemorrhage,2,0.04
+Arterial rupture,2,0.04
+Shock,2,0.04
+Skeletal dysplasia,2,0.04
+Skin abrasion,2,0.04
+Skin atrophy,2,0.04
+Retroperitoneal haematoma,2,0.04
+Rhinorrhoea,2,0.04
+Drug reaction with eosinophilia and systemic symptoms,2,0.04
+Facial pain,2,0.04
+Factor V Leiden mutation,2,0.04
+Faecal occult blood positive,2,0.04
+Haemorrhage urinary tract,2,0.04
+Respiratory distress,2,0.04
+Pyelonephritis,2,0.04
+Rash erythematous,2,0.04
+Rash macular,2,0.04
+Rash papular,2,0.04
+Renal atrophy,2,0.04
+Product substitution issue,2,0.04
+Prostatic disorder,2,0.04
+Prosthetic cardiac valve thrombosis,2,0.04
+Pruritus genital,2,0.04
+Product distribution issue,2,0.04
+Product quality issue,2,0.04
+Foetal exposure timing unspecified,2,0.04
+Carotid artery occlusion,2,0.04
+Carotid artery stenosis,2,0.04
+Head discomfort,2,0.04
+Arthropod bite,2,0.04
+Back disorder,2,0.04
+Barrett's oesophagus,2,0.04
+Embolic cerebral infarction,2,0.04
+Embolism,2,0.04
+Embolism venous,2,0.04
+Post procedural stroke,2,0.04
+Platelet count decreased,2,0.04
+Platelet count increased,2,0.04
+Pollakiuria,2,0.04
+Poor peripheral circulation,2,0.04
+Poor prognosis,2,0.04
+Post procedural complication,2,0.04
+Pericarditis,2,0.04
+Capillaritis,2,0.04
+Cardiac aneurysm,2,0.04
+Cardiac flutter,2,0.04
+Cardiac valve disease,2,0.04
+Faeces discoloured,2,0.04
+Fear,2,0.04
+Fibrin D dimer increased,2,0.04
+Flatulence,2,0.04
+Fluid retention,2,0.04
+Peritoneal haematoma,2,0.04
+Petechiae,2,0.04
+Panic attack,2,0.04
+Blindness,2,0.04
+Blood creatinine abnormal,2,0.04
+Blood creatinine increased,2,0.04
+Open globe injury,2,0.04
+Osteochondrodysplasia,2,0.04
+Hypovolaemic shock,2,0.04
+Hot flush,2,0.04
+Hyperkalaemia,2,0.04
+Oxygen saturation decreased,2,0.04
+Pain of skin,2,0.04
+Palliative care,2,0.04
+Palmoplantar keratoderma,2,0.04
+Neutropenia,2,0.04
+No adverse event,2,0.04
+Non-small cell lung cancer,2,0.04
+Normocytic anaemia,2,0.04
+Oesophageal varices haemorrhage,2,0.04
+Bone pain,2,0.04
+Infusion site haemorrhage,2,0.04
+Infusion site pain,2,0.04
+Injury,2,0.04
+Cardiopulmonary failure,2,0.04
+Hyponatraemia,2,0.04
+Neck pain,2,0.04
+Neoplasm,2,0.04
+Erythema multiforme,2,0.04
+Coagulation factor V level abnormal,2,0.04
+Coagulation factor deficiency,2,0.04
+Blood pressure systolic decreased,2,0.04
+Multiple epiphyseal dysplasia,2,0.04
+Multiple fractures,2,0.04
+Muscle twitching,2,0.04
+Musculoskeletal pain,2,0.04
+Irritability,2,0.04
+Brachydactyly,2,0.04
+Brain contusion,2,0.04
+Impaired healing,2,0.04
+Impaired work ability,2,0.04
+Incontinence,2,0.04
+Infection susceptibility increased,2,0.04
+Inflammation,2,0.04
+Blood pressure fluctuation,2,0.04
+Emotional distress,2,0.04
+Macular oedema,2,0.04
+Movement disorder,2,0.04
+Multiple allergies,2,0.04
+Liver disorder,2,0.04
+Lower respiratory tract infection,2,0.04
+Lung cancer metastatic,2,0.04
+Macular degeneration,2,0.04
+Coagulopathy,2,0.04
+Congenital anomaly,2,0.04
+Eye haemorrhage,2,0.04
+Intestinal haemorrhage,2,0.04
+Eye pruritus,2,0.04
+Breast cancer,2,0.04
+Bronchitis,2,0.04
+Bronchopulmonary aspergillosis allergic,2,0.04
+Ventricular extrasystoles,2,0.04
+Vertebrobasilar artery stenosis,2,0.04
+Urine odour abnormal,2,0.04
+Vaginal haemorrhage,2,0.04
+Vascular pseudoaneurysm,2,0.04
+Decreased appetite,2,0.04
+Vitamin D deficiency,2,0.04
+Acquired haemophilia,2,0.04
+Adenocarcinoma metastatic,1,0.02
+Activated partial thromboplastin time prolonged,1,0.02
+Acute coronary syndrome,1,0.02
+Acute generalised exanthematous pustulosis,1,0.02
+Acute macular neuroretinopathy,1,0.02
+Vitamin B12 increased,1,0.02
+Vitamin D decreased,1,0.02
+Toxic skin eruption,1,0.02
+Toxicity to various agents,1,0.02
+Transcription medication error,1,0.02
+Transferrin saturation decreased,1,0.02
+Traumatic haemorrhage,1,0.02
+Traumatic heart injury,1,0.02
+Chest injury,1,0.02
+Cholelithiasis,1,0.02
+Cholestatic liver injury,1,0.02
+Vulvovaginal mycotic infection,1,0.02
+Weight abnormal,1,0.02
+Wound infection,1,0.02
+Wound secretion,1,0.02
+Cytomegalovirus infection reactivation,1,0.02
+Dacryostenosis acquired,1,0.02
+Traumatic shock,1,0.02
+Intra-abdominal haemorrhage,1,0.02
+Intracranial pressure increased,1,0.02
+Iron deficiency,1,0.02
+Eye pain,1,0.02
+Eyelid disorder,1,0.02
+Eyelid ptosis,1,0.02
+Left atrial enlargement,1,0.02
+Left ventricular dysfunction,1,0.02
+Left ventricular failure,1,0.02
+Breast disorder,1,0.02
+Breast mass,1,0.02
+Breath sounds abnormal,1,0.02
+Bronchopulmonary aspergillosis,1,0.02
+Bullous haemorrhagic dermatosis,1,0.02
+Bursitis,1,0.02
+Ventricular enlargement,1,0.02
+Extravasation,1,0.02
+Eye disorder,1,0.02
+Eye haematoma,1,0.02
+Eye irritation,1,0.02
+Jugular vein thrombosis,1,0.02
+Kidney infection,1,0.02
+Kidney rupture,1,0.02
+Klebsiella infection,1,0.02
+Laboratory test abnormal,1,0.02
+Lactic acidosis,1,0.02
+Laryngeal disorder,1,0.02
+Intentional dose omission,1,0.02
+Intentional overdose,1,0.02
+Intercepted medication error,1,0.02
+Intervertebral disc protrusion,1,0.02
+Intervertebral discitis,1,0.02
+Mixed liver injury,1,0.02
+Mucous stools,1,0.02
+Leukaemia,1,0.02
+Leukopenia,1,0.02
+Ligament sprain,1,0.02
+Livedo reticularis,1,0.02
+Liver function test abnormal,1,0.02
+Liver function test increased,1,0.02
+Liver injury,1,0.02
+Lyme disease,1,0.02
+Lymphadenopathy,1,0.02
+Lymphocele,1,0.02
+Lymphopenia,1,0.02
+Lymphorrhoea,1,0.02
+Cold sweat,1,0.02
+Colon cancer,1,0.02
+Musculoskeletal stiffness,1,0.02
+Blood potassium abnormal,1,0.02
+Blood potassium increased,1,0.02
+Blood pressure diastolic abnormal,1,0.02
+Encephalopathy,1,0.02
+Mandibular mass,1,0.02
+Mania,1,0.02
+Mass,1,0.02
+Mediastinal haematoma,1,0.02
+Menstruation irregular,1,0.02
+Mental impairment,1,0.02
+Mesenteric vein thrombosis,1,0.02
+Metastases to bone,1,0.02
+Metastases to central nervous system,1,0.02
+Mitral valve disease,1,0.02
+Mitral valve incompetence,1,0.02
+Blood pressure systolic increased,1,0.02
+Blood urea increased,1,0.02
+Blood viscosity increased,1,0.02
+Muscle atrophy,1,0.02
+Muscle fatigue,1,0.02
+Muscle tightness,1,0.02
+Musculoskeletal chest pain,1,0.02
+Musculoskeletal discomfort,1,0.02
+Irritable bowel syndrome,1,0.02
+Brain compression,1,0.02
+Brain fog,1,0.02
+Brain neoplasm,1,0.02
+Impaired quality of life,1,0.02
+Incorrect dosage administered,1,0.02
+Incorrect dose administered by product,1,0.02
+Infection,1,0.02
+Hypocalcaemia,1,0.02
+Hypokinesia,1,0.02
+Nasal oedema,1,0.02
+Nasal septum deviation,1,0.02
+Neck injury,1,0.02
+Neovascular age-related macular degeneration,1,0.02
+Nephropathy,1,0.02
+End stage renal disease,1,0.02
+Endometrial cancer metastatic,1,0.02
+Epstein-Barr virus infection reactivation,1,0.02
+Erectile dysfunction,1,0.02
+Erosive oesophagitis,1,0.02
+Erythema annulare,1,0.02
+Exostosis,1,0.02
+Exposure to chemical pollution,1,0.02
+Circulatory collapse,1,0.02
+Myelocytosis,1,0.02
+Myelosuppression,1,0.02
+Myopia,1,0.02
+Nail pigmentation,1,0.02
+Nasal congestion,1,0.02
+Nasal discomfort,1,0.02
+Nasal obstruction,1,0.02
+Influenza like illness,1,0.02
+Infusion site erythema,1,0.02
+Infusion site inflammation,1,0.02
+Injection site bruising,1,0.02
+Cardiomyopathy,1,0.02
+Hypertensive crisis,1,0.02
+Hypertonia,1,0.02
+Hypnic headache,1,0.02
+Hypoalbuminaemia,1,0.02
+Hyperlipidaemia,1,0.02
+Oxygen saturation abnormal,1,0.02
+Pallor,1,0.02
+Pancreatic carcinoma,1,0.02
+Nerve compression,1,0.02
+Nerve injury,1,0.02
+Night sweats,1,0.02
+Non-cardiac chest pain,1,0.02
+Nonspecific reaction,1,0.02
+Obstructive shock,1,0.02
+Ocular hyperaemia,1,0.02
+Ocular icterus,1,0.02
+Oesophageal obstruction,1,0.02
+Oesophageal stenosis,1,0.02
+Oesophageal ulcer,1,0.02
+Body height decreased,1,0.02
+Orthostatic hypotension,1,0.02
+Orthostatic intolerance,1,0.02
+Ovarian cancer,1,0.02
+Overdose,1,0.02
+Hyposplenism,1,0.02
+Idiopathic interstitial pneumonia,1,0.02
+Ileus,1,0.02
+Immune thrombocytopenia,1,0.02
+Immune-mediated myositis,1,0.02
+Immunisation,1,0.02
+Hernia,1,0.02
+Hernia repair,1,0.02
+Hiccups,1,0.02
+Hip arthroplasty,1,0.02
+Hunger,1,0.02
+Hyperammonaemia,1,0.02
+Pigmentation disorder,1,0.02
+Pancreatic neoplasm,1,0.02
+Pancreatitis,1,0.02
+Pancytopenia,1,0.02
+Parkinson's disease,1,0.02
+Parosmia,1,0.02
+Pathological fracture,1,0.02
+Pelvic haemorrhage,1,0.02
+Bilirubin conjugated increased,1,0.02
+Blindness unilateral,1,0.02
+Blood blister,1,0.02
+Blood cholesterol increased,1,0.02
+Blood creatine abnormal,1,0.02
+Oral fungal infection,1,0.02
+Oral herpes,1,0.02
+Oropharyngeal pain,1,0.02
+Penile haemorrhage,1,0.02
+Perforated ulcer,1,0.02
+Pericarditis constrictive,1,0.02
+Peripheral arterial occlusive disease,1,0.02
+Peripheral artery thrombosis,1,0.02
+Cardiac amyloidosis,1,0.02
+Cardiac failure acute,1,0.02
+Cardiac fibrillation,1,0.02
+Faeces soft,1,0.02
+Fat embolism,1,0.02
+Feeling jittery,1,0.02
+Fibromyalgia,1,0.02
+Peripheral sensorimotor neuropathy,1,0.02
+Peripheral sensory neuropathy,1,0.02
+Peripheral venous disease,1,0.02
+Pernicious anaemia,1,0.02
+Postoperative abscess,1,0.02
+Postoperative thrombosis,1,0.02
+Premature delivery,1,0.02
+Piriformis syndrome,1,0.02
+Plasma cell myeloma,1,0.02
+Pneumomediastinum,1,0.02
+Pneumonia fungal,1,0.02
+Pneumothorax,1,0.02
+Polychondritis,1,0.02
+Polycythaemia,1,0.02
+Dysphonia,1,0.02
+Dysstasia,1,0.02
+Dysuria,1,0.02
+Blood electrolytes increased,1,0.02
+Blood glucose abnormal,1,0.02
+Blood iron decreased,1,0.02
+Autonomic nervous system imbalance,1,0.02
+Autonomic neuropathy,1,0.02
+Axillary vein thrombosis,1,0.02
+Babesiosis,1,0.02
+Basal cell carcinoma,1,0.02
+Basal ganglia haematoma,1,0.02
+Basal ganglia haemorrhage,1,0.02
+Ear swelling,1,0.02
+Eating disorder,1,0.02
+Ecchymosis,1,0.02
+Ejection fraction decreased,1,0.02
+Electrolyte imbalance,1,0.02
+Embolic stroke,1,0.02
+Embolism arterial,1,0.02
+Emergency care examination,1,0.02
+Post thrombotic syndrome,1,0.02
+Cerebral artery stenosis,1,0.02
+"Hallucination, auditory",1,0.02
+Hand fracture,1,0.02
+Arthritis infective,1,0.02
+Ascites,1,0.02
+Aspergilloma,1,0.02
+Aspiration,1,0.02
+Aspiration bursa,1,0.02
+Atrial appendage closure,1,0.02
+Prescribed overdose,1,0.02
+Procedural pain,1,0.02
+Proctitis,1,0.02
+Product commingling,1,0.02
+Attention deficit hyperactivity disorder,1,0.02
+Autoimmune disorder,1,0.02
+Autoimmune haemolytic anaemia,1,0.02
+Benign neoplasm,1,0.02
+Biliary colic,1,0.02
+Product container issue,1,0.02
+Product container seal issue,1,0.02
+Product expiration date issue,1,0.02
+Product lot number issue,1,0.02
+Product odour abnormal,1,0.02
+Flushing,1,0.02
+Foetal exposure during pregnancy,1,0.02
+Hepatic enzyme increased,1,0.02
+Hepatic haemorrhage,1,0.02
+Hepatitis,1,0.02
+Hepatotoxicity,1,0.02
+Cat scratch disease,1,0.02
+Cerebellar stroke,1,0.02
+Cerebral artery embolism,1,0.02
+Renal abscess,1,0.02
+Renal cyst haemorrhage,1,0.02
+Renal injury,1,0.02
+Renal pain,1,0.02
+Product tampering,1,0.02
+Product temperature excursion issue,1,0.02
+Product use in unapproved indication,1,0.02
+Prostatic haemorrhage,1,0.02
+Prothrombin time prolonged,1,0.02
+Psoriasis,1,0.02
+Psychotic disorder,1,0.02
+Pulmonary arterial hypertension,1,0.02
+Pulmonary haemorrhage,1,0.02
+Pulmonary mass,1,0.02
+Pulse abnormal,1,0.02
+Purpura,1,0.02
+Haemorrhagic ascites,1,0.02
+Haemorrhagic diathesis,1,0.02
+Haemorrhagic disorder,1,0.02
+Dyschezia,1,0.02
+Dysgeusia,1,0.02
+Dysmenorrhoea,1,0.02
+Residual symptom,1,0.02
+Respiratory arrest,1,0.02
+Respiratory tract congestion,1,0.02
+Radiation injury,1,0.02
+Radiation oedema,1,0.02
+Rectal cancer,1,0.02
+Red blood cell count increased,1,0.02
+Red blood cell transfusion,1,0.02
+Reflux laryngitis,1,0.02
+Refusal of treatment by relative,1,0.02
+Drug dependence,1,0.02
+Drug effect less than expected,1,0.02
+Drug effective for unapproved indication,1,0.02
+Drug eruption,1,0.02
+Drug titration error,1,0.02
+Drug tolerance,1,0.02
+Drug-disease interaction,1,0.02
+Heart failure with preserved ejection fraction,1,0.02
+Heart failure with reduced ejection fraction,1,0.02
+Heart rate abnormal,1,0.02
+Hemiplegia,1,0.02
+Haemobilia,1,0.02
+Haemodynamic instability,1,0.02
+Haemoglobin abnormal,1,0.02
+Haemolysis,1,0.02
+Haemorrhage subcutaneous,1,0.02
+Skin burning sensation,1,0.02
+Respiratory tract infection,1,0.02
+Restlessness,1,0.02
+Restrictive cardiomyopathy,1,0.02
+Retinal artery occlusion,1,0.02
+Retinal artery stenosis,1,0.02
+Retroperitoneal haemorrhage,1,0.02
+Rhabdomyolysis,1,0.02
+Rheumatic disorder,1,0.02
+Rhinalgia,1,0.02
+Rotator cuff syndrome,1,0.02
+Sarcopenia,1,0.02
+Seasonal allergy,1,0.02
+Secretion discharge,1,0.02
+Self-medication,1,0.02
+Renal vascular thrombosis,1,0.02
+Gastrointestinal neoplasm,1,0.02
+Gastrointestinal tract adenoma,1,0.02
+Gastrointestinal vascular malformation haemorrhagic,1,0.02
+Dizziness postural,1,0.02
+Dolichocolon acquired,1,0.02
+Skin cancer,1,0.02
+Skin induration,1,0.02
+Skin necrosis,1,0.02
+Sensory disturbance,1,0.02
+Anti factor Xa activity decreased,1,0.02
+Aortic intramural haematoma,1,0.02
+Aortic valve disease,1,0.02
+Aphonia,1,0.02
+Arteriovenous malformation,1,0.02
+Sinus tachycardia,1,0.02
+Sinusitis,1,0.02
+Counterfeit product administered,1,0.02
+Creutzfeldt-Jakob disease,1,0.02
+Cushing's syndrome,1,0.02
+Cystatin C increased,1,0.02
+Disease risk factor,1,0.02
+Diverticulitis intestinal perforated,1,0.02
+Diverticulum intestinal,1,0.02
+Haemorrhagic erosive gastritis,1,0.02
+Haemorrhoids,1,0.02
+Hair growth abnormal,1,0.02
+Cardiovascular function test abnormal,1,0.02
+Chronic left ventricular failure,1,0.02
+Chronic lymphocytic leukaemia,1,0.02
+Gastritis,1,0.02
+Gastroduodenal ulcer,1,0.02
+Gastroenteritis,1,0.02
+Conjunctival cyst,1,0.02
+Stasis dermatitis,1,0.02
+Stenosis,1,0.02
+Sternal fracture,1,0.02
+Steroid diabetes,1,0.02
+Stoma site haemorrhage,1,0.02
+Skin reaction,1,0.02
+Skull fracture,1,0.02
+Small cell lung cancer,1,0.02
+Small intestinal obstruction,1,0.02
+Sneezing,1,0.02
+Social problem,1,0.02
+Speech disorder,1,0.02
+Splenic haematoma,1,0.02
+Splenic injury,1,0.02
+Squamous cell carcinoma,1,0.02
+Gamma-glutamyltransferase increased,1,0.02
+Gangrene,1,0.02
+Gastric fistula,1,0.02
+Chalazion,1,0.02
+Synovial rupture,1,0.02
+Systolic dysfunction,1,0.02
+Tachypnoea,1,0.02
+Target skin lesion,1,0.02
+Temperature intolerance,1,0.02
+Temporomandibular pain and dysfunction syndrome,1,0.02
+Squamous cell carcinoma of the oral cavity,1,0.02
+Depressed level of consciousness,1,0.02
+Dermatitis allergic,1,0.02
+Device dislocation,1,0.02
+Dilatation ventricular,1,0.02
+Congestive hepatopathy,1,0.02
+Subclavian vein thrombosis,1,0.02
+Subcutaneous emphysema,1,0.02
+Suicide threat,1,0.02
+Sunburn,1,0.02
+Superficial vein thrombosis,1,0.02
+Superior sagittal sinus thrombosis,1,0.02
+Suspected counterfeit product,1,0.02
+Swelling of eyelid,1,0.02
+Gastrointestinal wall thickening,1,0.02
+Gingival disorder,1,0.02
+Glaucoma,1,0.02
+Haematocrit decreased,1,0.02
+Haematoma infection,1,0.02
+Fracture blisters,1,0.02
+Gallbladder disorder,1,0.02
+Gallbladder rupture,1,0.02
+Tongue neoplasm malignant stage unspecified,1,0.02
+Tooth discolouration,1,0.02
+Tooth disorder,1,0.02
+Tooth fracture,1,0.02
+Tenderness,1,0.02
+Altered state of consciousness,1,0.02
+Amaurosis fugax,1,0.02
+Anal haemorrhage,1,0.02
+Anastomotic haemorrhage,1,0.02
+Angina pectoris,1,0.02
+Angiodysplasia,1,0.02
+Angiogram,1,0.02
+Angiopathy,1,0.02
+Anorectal polyp,1,0.02
+Testicular pain,1,0.02
+Thalamic stroke,1,0.02
+Treatment delayed,1,0.02
+Tubulointerstitial nephritis,1,0.02
+Tumour lysis syndrome,1,0.02
+Tumour thrombosis,1,0.02
+Type I hypersensitivity,1,0.02
+Ulcer haemorrhage,1,0.02
+Thalamus haemorrhage,1,0.02
+Therapeutic embolisation,1,0.02
+Therapeutic product effect decreased,1,0.02
+Therapeutic product effect increased,1,0.02
+Therapeutic response shortened,1,0.02
+Therapy change,1,0.02
+Thyroid hormones increased,1,0.02
+Thyroid neoplasm,1,0.02
+Tongue cancer metastatic,1,0.02
+Tongue disorder,1,0.02
+Vitreous floaters,1,0.02
+Abnormal uterine bleeding,1,0.02
+Adverse reaction,1,0.02
+Affective disorder,1,0.02
+Abortion spontaneous,1,0.02
+Allergic transfusion reaction,1,0.02
+Accident,1,0.02
+Vena cava filter insertion,1,0.02
+Acquired gene mutation,1,0.02
+Victim of abuse,1,0.02
+Viral infection,1,0.02
+Visceral venous thrombosis,1,0.02
+Abdominal tenderness,1,0.02
+Visual acuity reduced,1,0.02
+Vulval cancer,1,0.02
+Toothache,1,0.02
+Vertebral artery thrombosis,1,0.02
+Vestibular disorder,1,0.02
+Food allergy,1,0.02
+Food refusal,1,0.02
+Urinary sediment,1,0.02
+Vaginal discharge,1,0.02
+Varicose vein,1,0.02
+Vascular stenosis,1,0.02
+Acute myocardial infarction,1,0.02
+Acute pulmonary oedema,1,0.02
+Dark circles under eyes,1,0.02
+Decubitus ulcer,1,0.02
+Delirium,1,0.02
+Dementia Alzheimer's type,1,0.02
+Unintentional medical device removal,1,0.02
+Urinary bladder haemorrhage,1,0.02
